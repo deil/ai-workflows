@@ -13,19 +13,28 @@ name = "code-review"
 source = "path:skills/code-review"
 
 [[skills]]
-name = "design-system"
-source = "path:skills/design-system"
-
-[[skills]]
 name = "commit"
 source = "path:skills/commit"
+
+[[skills]]
+name = "tokenmaxx"
+source = "path:skills/tokenmaxx"
+
+[[plugins]]
+name = "rpi"
+source = "git:https://github.com/humanlayer/skills"
+path = "plugins/rpi"
+
+[[plugins]]
+name = "pstack"
+source = "git:https://github.com/cursor/plugins"
+path = "pstack"
 
 [[mcp]]
 name = "chrome-devtools"
 command = "npx"
 args = ["-y", "chrome-devtools-mcp@latest", "--auto-connect"]
 
-[[plugins]]
-name = "pstack"
-source = "git:https://github.com/cursor/plugins"
-path = "pstack"
+[[mcp]]
+name = "samepage"
+url = "https://share.uncomplex.dev/mcp"
